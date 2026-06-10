@@ -1,0 +1,15 @@
+{
+  "slot": "legs",
+  "name": {
+    "en_us": "Technoblade's Pants",
+    "ru_ru": "Штаны Текноблейда"
+  },
+  "textures": {
+    "male": "trueclothes:clothing/techno_pants_m.png"
+  },
+  "dye": {
+    "dyeable": false,
+    "default": "#FFFFFF"
+  },
+  "rarity": "common"
+}

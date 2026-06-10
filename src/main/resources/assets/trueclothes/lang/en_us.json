@@ -1,0 +1,16 @@
+{
+  "itemGroup.trueclothes": "True Clothes",
+  "item.trueclothes.clothing": "Clothing",
+  "trueclothes.slot.head": "Head",
+  "trueclothes.slot.chest": "Chest",
+  "trueclothes.slot.legs": "Legs",
+  "trueclothes.slot.feet": "Feet",
+  "trueclothes.gender.male": "Male",
+  "trueclothes.gender.female": "Female",
+  "trueclothes.gender.unisex": "Unisex",
+  "tooltip.trueclothes.dyeable": "Dyeable",
+  "tooltip.trueclothes.unconfigured": "Unconfigured clothing",
+  "container.trueclothes.clothing": "Clothing",
+  "key.categories.trueclothes": "True Clothes",
+  "key.trueclothes.open": "Open Clothing"
+}

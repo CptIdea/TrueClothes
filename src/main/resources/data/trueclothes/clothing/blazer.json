@@ -1,0 +1,15 @@
+{
+  "slot": "chest",
+  "name": {
+    "en_us": "Blazer",
+    "ru_ru": "Пиджак"
+  },
+  "textures": {
+    "male": "trueclothes:clothing/blazer_m.png"
+  },
+  "dye": {
+    "dyeable": false,
+    "default": "#FFFFFF"
+  },
+  "rarity": "common"
+}

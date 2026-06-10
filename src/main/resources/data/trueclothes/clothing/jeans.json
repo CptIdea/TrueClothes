@@ -1,0 +1,16 @@
+{
+  "slot": "legs",
+  "name": {
+    "en_us": "Jeans",
+    "ru_ru": "Джинсы"
+  },
+  "textures": {
+    "male": "trueclothes:clothing/jeans_m.png"
+  },
+  "dye": {
+    "dyeable": true,
+    "default": "#FFFFFF",
+    "mask": "trueclothes:clothing/jeans_dye.png"
+  },
+  "rarity": "common"
+}

@@ -1,0 +1,71 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+
+group = 'me.cptidea.trueclothes'
+version = '0.1.0'
+
+base { archivesName = 'trueclothes' }
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+
+repositories {
+    mavenCentral()
+}
+
+// ---- versions ----
+ext.mc = '1.21.1'
+
+neoForge {
+    version = '21.1.233'
+
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+        }
+    }
+
+    mods {
+        trueclothes {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+// Expand placeholders in the mod metadata
+def modProps = [
+        mod_id     : 'trueclothes',
+        mod_version: project.version.toString(),
+        mc_version : mc,
+]
+tasks.named('processResources').configure {
+    inputs.properties(modProps)
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand(modProps)
+    }
+}
+
+// Convenience: copy the built jar into a mods folder.
+// -PmodsDir=<path> or env TRUECLOTHES_MODS_DIR; no-op if neither is set.
+def modsOut = project.findProperty('modsDir') ?: System.getenv('TRUECLOTHES_MODS_DIR')
+tasks.register('copyToMods', Copy) {
+    dependsOn tasks.named('jar')
+    from tasks.named('jar')
+    if (modsOut) {
+        into modsOut
+        doLast { println "Copied mod jar to: ${modsOut}" }
+    } else {
+        into layout.buildDirectory.dir('copyToMods-noop')
+        exclude '**/*'
+        doFirst {
+            println "copyToMods: no destination set. Pass -PmodsDir=<path> or set TRUECLOTHES_MODS_DIR. Skipping."
+        }
+    }
+}

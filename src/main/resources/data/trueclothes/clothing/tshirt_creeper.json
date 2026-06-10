@@ -1,0 +1,16 @@
+{
+  "slot": "chest",
+  "name": {
+    "en_us": "Creeper T-Shirt",
+    "ru_ru": "Футболка крипера"
+  },
+  "textures": {
+    "male": "trueclothes:clothing/tshirt_creeper_m.png"
+  },
+  "dye": {
+    "dyeable": true,
+    "default": "#FFFFFF",
+    "mask": "trueclothes:clothing/tshirt_creeper_dye.png"
+  },
+  "rarity": "common"
+}

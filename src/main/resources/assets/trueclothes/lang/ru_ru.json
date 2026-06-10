@@ -1,0 +1,16 @@
+{
+  "itemGroup.trueclothes": "True Clothes",
+  "item.trueclothes.clothing": "Одежда",
+  "trueclothes.slot.head": "Голова",
+  "trueclothes.slot.chest": "Грудь",
+  "trueclothes.slot.legs": "Ноги",
+  "trueclothes.slot.feet": "Стопы",
+  "trueclothes.gender.male": "Мужской",
+  "trueclothes.gender.female": "Женский",
+  "trueclothes.gender.unisex": "Унисекс",
+  "tooltip.trueclothes.dyeable": "Красится",
+  "tooltip.trueclothes.unconfigured": "Ненастроенная одежда",
+  "container.trueclothes.clothing": "Одежда",
+  "key.categories.trueclothes": "True Clothes",
+  "key.trueclothes.open": "Открыть одежду"
+}

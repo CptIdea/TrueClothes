@@ -1,0 +1,15 @@
+{
+  "slot": "chest",
+  "name": {
+    "en_us": "Technoblade's Jacket",
+    "ru_ru": "Куртка Текноблейда"
+  },
+  "textures": {
+    "male": "trueclothes:clothing/techno_jacket_m.png"
+  },
+  "dye": {
+    "dyeable": false,
+    "default": "#FFFFFF"
+  },
+  "rarity": "common"
+}
